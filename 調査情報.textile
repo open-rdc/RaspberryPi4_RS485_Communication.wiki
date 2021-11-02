@@ -1,3 +1,0 @@
-Welcome to the RaspberryPi4_RS485_Communication wiki!
-こちらに調査した情報(URLなど)をまとめます。
-https://kondo-robot.com/w/wp-content/uploads/B3M_SoftwareManual1.2.0.3.pdf
